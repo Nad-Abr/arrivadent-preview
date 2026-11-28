@@ -319,9 +319,9 @@ img,svg,canvas{display:block}
 .fbot a{color:var(--g3);text-decoration:none}
 .fbot a:hover{color:#fff}
 .fbot nav{display:flex;gap:18px;flex-wrap:wrap}
-.fcred{margin:18px 0 0;font-size:12.5px;color:var(--g5)}
-.fcred a{color:var(--g3);text-decoration:none;border-bottom:1px solid rgba(255,255,255,.18);transition:color .3s,border-color .3s}
-.fcred a:hover{color:#fff;border-color:#fff}
+.fcred{display:inline-flex;align-items:center;gap:14px;margin-top:22px;padding:10px 18px;border-radius:999px;border:1px solid rgba(255,255,255,.12);background:rgba(255,255,255,.03);font-size:11px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--g4);text-decoration:none;transition:border-color .4s,color .4s,transform .5s var(--ease),box-shadow .4s}
+.fcred img{height:24px;width:auto}
+.fcred:hover{color:#fff;border-color:rgba(212,255,58,.55);box-shadow:0 0 30px -8px rgba(212,255,58,.35);transform:translateY(-2px)}
 .cta h2{font-size:clamp(44px,7vw,104px);line-height:.98;letter-spacing:-.05em;font-weight:500;margin:22px auto 0}
 .smile{position:relative;width:min(760px,92%);margin:-10px auto 0;aspect-ratio:760/220}
 .smile svg{width:100%;height:100%;overflow:visible}
@@ -766,7 +766,7 @@ img,svg,canvas{display:block}
     </div>
     <div class="fword" aria-hidden="true">ARRIVADENT</div>
     <div class="fbot"><span>© 2026 Clinica Arrivadent, S.L. · Nº Registro Sanitario 239170251044</span><nav aria-label="Textos legales"><a href="aviso-legal.html">Aviso legal</a><a href="politica-de-privacidad.html">Política de privacidad</a><a href="politica-de-cookies.html">Política de cookies</a></nav></div>
-    <p class="fcred">Diseño web: <a href="https://nexsocialmedia.es" target="_blank" rel="noopener">NEX Social Media</a></p>
+    <a class="fcred" href="https://nexsocialmedia.es" target="_blank" rel="noopener" aria-label="Diseño web: NEX Social Media"><span>Diseño web</span><img src="assets/nex-logo.png" width="70" height="24" alt=""></a>
   </div>
 </footer>
 
